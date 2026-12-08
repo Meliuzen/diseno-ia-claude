@@ -33,7 +33,7 @@ Abrir Claude Code dentro de la carpeta del arnés:
 | macOS | `cd ~/Documents/diseno-ia-claude` y `claude` |
 | Linux | `cd ~/diseno-ia-claude` y `claude` |
 | Windows | `cd $HOME\Documents\diseno-ia-claude` y `claude` |
-Claude lee `CLAUDE.md`, que importa los seis archivos de `proyecto/`. Comprobar con el comando `/memory`: deben aparecer los archivos cargados. Pedir entonces: "Voy en la semana 1 y trabajo la marca Melius GO."
+Claude lee `CLAUDE.md`, que importa los siete archivos de `proyecto/`. Comprobar con el comando `/memory`: deben aparecer los archivos cargados. Pedir entonces: "Voy en la semana 1 y trabajo la marca Melius GO."
 
 ### 4. Usarlo desde la carpeta de tu proyecto de diseño
 Opción A: copiar `CLAUDE.md` y la carpeta `proyecto/` a tu carpeta de trabajo y abrir `claude` allí.
