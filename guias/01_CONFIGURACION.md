@@ -5,6 +5,12 @@
 - Navegador actualizado (Chrome, Edge o Safari).
 - Los archivos de este repositorio descargados (ver README).
 
+## Licencias (para quien compra)
+- El arnés requiere claude.ai en el navegador con un plan de pago que incluya Proyectos y conectores. Precios y alcance exactos: verificar en claude.com/pricing antes de comprar; no se citan aquí porque cambian.
+- Para un equipo conviene un plan de equipo (Team) en lugar de cuentas individuales: administración central de usuarios y facturación, y proyectos compartidos para que todos usen las mismas instrucciones. Confirmar en la página de precios que el plan elegido incluya compartir proyectos y administrar conectores.
+- Antes de comprar, validar con una cuenta de prueba que se puede crear el proyecto y activar al menos un conector (Canva o Drive).
+- Asignar un administrador (TI) que cree el proyecto una vez y lo comparta, en lugar de que cada persona lo arme.
+
 ## Pasos
 1. Entrar a claude.ai e iniciar sesión.
 2. Menú lateral, **Proyectos**, **Nuevo proyecto**. Nombre sugerido: `Diseño con IA - Melius`.

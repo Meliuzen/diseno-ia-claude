@@ -24,6 +24,7 @@ Después seguir `guias/01_CONFIGURACION.md`.
 
 ## Alcance y límites
 
+- Requiere claude.ai en navegador con plan de pago (ver `guias/01_CONFIGURACION.md`, sección Licencias).
 - No incluye claves ni datos internos; es contenido público.
 - Los límites gratuitos, planes y créditos de cada herramienta cambian: verificar en el sitio oficial.
 - Nano Banana, Flow y Adobe no tienen conector; Claude redacta los prompts y la persona los ejecuta allá.
