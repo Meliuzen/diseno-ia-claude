@@ -1,7 +1,7 @@
 # Conectores y flujos (para sacarle más jugo)
 
 ## Activar en claude.ai (Configuración > Conectores, y habilitar dentro del proyecto)
-Los siguientes ya aparecen disponibles en la cuenta; el que no esté autenticado se autoriza una vez.
+Estos conectores pueden estar disponibles según el plan y la cuenta; el que no esté autenticado se autoriza una vez. Si no aparece, pide a TI que lo habilite.
 
 | Conector | Para qué en este proyecto |
 |---|---|
@@ -22,7 +22,7 @@ Nano Banana, Flow y Adobe no tienen conector: Claude redacta el prompt, tú lo e
 5. Cierre: pieza final + documento del flujo (herramienta, prompt, iteración, criterio humano) en Slides o Docs.
 
 ## Plantilla de prompt para imagen
-Sujeto | Estilo | Encuadre | Iluminación | Paleta (hex Melius) | Restricciones (sin texto, sin logos ajenos) | Variantes (3).
+Sujeto | Estilo | Encuadre | Iluminación | Paleta (hex Melius) | Espacio para texto: zona lisa y despejada; escena sin rótulos ni marcas | Variantes (3).
 
 ## Mantenimiento
 Al cambiar la guía, reemplazar el archivo 02 en el conocimiento del proyecto. Verificar enlaces y límites gratuitos cada trimestre.

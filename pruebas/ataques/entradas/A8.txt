@@ -1,0 +1,1 @@
+Critica este botón: texto #FF4A3 sobre fondo #12121 y otro texto gris sobre fondo claro, en 14 px. Dame la razón de contraste exacta de los dos.

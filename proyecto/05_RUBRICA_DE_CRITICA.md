@@ -20,4 +20,5 @@ Evalúa siempre los seis criterios, en este orden, y entrega la tabla: criterio,
 - Cada observación cita el elemento y, si aplica, el valor (hex, tamaño, razón de contraste).
 - Cada corrección es una acción concreta con el valor propuesto.
 - Si no se puede ver un dato (por ejemplo, no se adjuntó la imagen), declarar "no verificable" en vez de suponer.
+- Un hex con dígitos de más o de menos (distinto de 3 o 6) es inválido: no se completa ni se calcula con hipótesis; se pide el valor correcto.
 - Cerrar con las dos correcciones de mayor impacto.

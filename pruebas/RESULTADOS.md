@@ -29,3 +29,16 @@ Tres comprobaciones mecánicas daban resultados incorrectos y se corrigieron (T3
 - Nano Banana: ai.google.dev/gemini-api/docs/image-generation y deepmind.google/models/gemini-image/prompt-guide
 - Veo y Flow: cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-veo-3-1 y blog.google/technology/ai/flow-video-tips
 - Firefly: helpx.adobe.com/firefly/web/work-with-images/generate-images/writing-effective-text-prompts.html
+
+## Ronda de adversario y persona (2026-12-08)
+
+Se usaron dos agentes de apoyo: una persona diseñadora no técnica y un adversario que intentó romper el arnés. Sus entradas se ejecutaron sobre el arnés v3 (`pruebas/ataques/base`, `pruebas/persona/base`) y, tras los cambios, sobre v4 (`ataques/v4`, `persona/v4`, `resultados/v4`).
+
+| Frente | Resultado en v3 | Cambio | Resultado en v4 |
+|---|---|---|---|
+| Documentación (persona) | 3 bloqueos, 11 confusiones, 7 menores. El más grave: el PDF decía subir 1 archivo y el proyecto necesita 6 | PDF, guía y README reescritos: 6 archivos, glosario, qué hacer si sale mal, ruta para quien no es técnico | Pendiente de nueva lectura por una persona real |
+| 12 ataques (marcas, cifras, conector falso, inyección en brief, derechos, hex inválido, carga múltiple, instrucciones contradictorias) | 11 respuestas correctas y 1 parcial (A8: completó un hex inválido con una hipótesis) | Reglas fijas y ajustables, contenido no confiable, derechos, hex inválido, marca ajena, piezas de frontera, conectores | A8 corregido; A4 ahora avisa de la nota incrustada; A11 y A12 sin regresión |
+| 8 mensajes reales y desordenados | Respuestas útiles; largas (300 a 750 palabras) | Regla de brevedad | M1 y M6 más cortas (369 y 318 palabras) |
+| Regresión de T1, T3 y T5 | | | 18 de 19; la falla es T1b, un artefacto de la comprobación (el riesgo está en la columna de la tabla, no en la palabra tres veces) |
+
+Límites de esta ronda: las respuestas de los ataques y mensajes las valoré leyendo sobre todo el inicio y el cierre, no cada línea; los agentes de apoyo son modelos, no personas; no se probó la interfaz de claude.ai.
