@@ -9,10 +9,18 @@ Proyecto listo para claude.ai que convierte a Claude en copiloto de diseño (tut
 | `proyecto/01_INSTRUCCIONES_DEL_PROYECTO.md` | Se pega en las instrucciones del proyecto |
 | `proyecto/02_CONOCIMIENTO_guia.md` | Se sube como archivo de conocimiento |
 | `proyecto/03_CONECTORES_Y_FLUJOS.md` | Referencia de conectores y flujos |
+| `proyecto/04_MARCAS.md` | Kits de marca: Melius corporativo y Melius GO |
+| `proyecto/05_RUBRICA_DE_CRITICA.md` | Rúbrica para criticar piezas, con contraste y severidad |
+| `proyecto/06_BIBLIOTECA_DE_PROMPTS.md` | Plantillas de prompts para imagen, video y briefs |
+| `proyecto/07_CURSO_DE_PROMPTS.md` | Curso de prompts con ejemplos débiles y fuertes |
+| `pruebas/` | Tareas de diseño, criterios, respuestas y resultados de la medición |
+| `ejemplos/` | Pieza antes y después, y captura de la descarga |
 | `guias/01_CONFIGURACION.md` | Guía: instalar y configurar |
 | `guias/02_USO_DIARIO.md` | Guía: usarlo en el día a día |
 | `guias/03_CONECTAR_HERRAMIENTAS.md` | Guía: conectar Canva, Figma, Drive y demás |
 | `guias/04_SACARLE_PARTIDO.md` | Guía: buenas prácticas y recetas |
+| `guias/05_USO_EN_NAVEGADOR_Y_CLI.md` | Guía: uso en navegador y en línea de comandos (macOS, Linux, Windows) |
+| `CLAUDE.md` | Carga el arnés en Claude Code al abrirlo en esta carpeta |
 
 ## Guía para diseñadores (PDF)
 

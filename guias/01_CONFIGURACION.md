@@ -17,7 +17,7 @@
 3. Descripción: "Copiloto de diseño: tutor, productor y crítico".
 4. En **Instrucciones del proyecto** pegar el contenido completo de `proyecto/01_INSTRUCCIONES_DEL_PROYECTO.md` (sin el título ni la línea inicial entre paréntesis).
 5. En **Conocimiento del proyecto** subir `proyecto/02_CONOCIMIENTO_guia.md`.
-6. Opcional: subir también `proyecto/03_CONECTORES_Y_FLUJOS.md` para que Claude conozca los flujos.
+6. Subir también `proyecto/03_` a `proyecto/07_` (conectores, marcas, rúbrica, biblioteca y curso de prompts).
 7. Guardar.
 
 ## Verificación
