@@ -1,0 +1,31 @@
+# Diseño con IA: arnés para Claude (Meliuzen)
+
+Proyecto listo para claude.ai que convierte a Claude en copiloto de diseño (tutor, productor y crítico) con la ruta de estudio Claude, Nano Banana, Flow y Adobe, y flujos con los conectores del equipo.
+
+## Contenido
+
+| Ruta | Qué es |
+|---|---|
+| `proyecto/01_INSTRUCCIONES_DEL_PROYECTO.md` | Se pega en las instrucciones del proyecto |
+| `proyecto/02_CONOCIMIENTO_guia.md` | Se sube como archivo de conocimiento |
+| `proyecto/03_CONECTORES_Y_FLUJOS.md` | Referencia de conectores y flujos |
+| `guias/01_CONFIGURACION.md` | Guía: instalar y configurar |
+| `guias/02_USO_DIARIO.md` | Guía: usarlo en el día a día |
+| `guias/03_CONECTAR_HERRAMIENTAS.md` | Guía: conectar Canva, Figma, Drive y demás |
+| `guias/04_SACARLE_PARTIDO.md` | Guía: buenas prácticas y recetas |
+
+## Cómo descargarlo
+
+1. Opción simple: botón verde **Code**, luego **Download ZIP**; descomprimir.
+2. Con git: `git clone https://github.com/Meliuzen/diseno-ia-claude.git`
+3. Un solo archivo: abrir el archivo en GitHub, botón **Raw**, guardar.
+
+Después seguir `guias/01_CONFIGURACION.md`.
+
+## Alcance y límites
+
+- No incluye claves ni datos internos; es contenido público.
+- Los límites gratuitos, planes y créditos de cada herramienta cambian: verificar en el sitio oficial.
+- Nano Banana, Flow y Adobe no tienen conector; Claude redacta los prompts y la persona los ejecuta allá.
+
+Mantiene: Dirección de Diseño y TI, Melius Services.
