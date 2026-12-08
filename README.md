@@ -14,6 +14,10 @@ Proyecto listo para claude.ai que convierte a Claude en copiloto de diseño (tut
 | `guias/03_CONECTAR_HERRAMIENTAS.md` | Guía: conectar Canva, Figma, Drive y demás |
 | `guias/04_SACARLE_PARTIDO.md` | Guía: buenas prácticas y recetas |
 
+## Guía para diseñadores (PDF)
+
+`documentacion/Melius_Guia_Configuracion_Diseno_IA_2026-12-08.pdf`: configuración paso a paso, sin conocimientos técnicos.
+
 ## Cómo descargarlo
 
 1. Opción simple: botón verde **Code**, luego **Download ZIP**; descomprimir.
