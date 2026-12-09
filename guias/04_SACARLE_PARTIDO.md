@@ -29,4 +29,4 @@ Elección final de concepto, aprobación de marca, uso de rostros o material de 
 Registrar por entregable: tiempo con y sin el arnés, número de iteraciones y satisfacción del cliente interno. Revisar al cierre de las 4 semanas y ajustar las instrucciones.
 
 ## Mejorar el arnés
-Proponer cambios por Pull Request o enviarlos a la Dirección de Diseño; actualizar `proyecto/` y avisar para que todos reemplacen sus archivos.
+Proponer cambios por Pull Request (solicitud de cambio en GitHub) o enviarlos a la Dirección de Diseño; actualizar `proyecto/` y avisar para que todos reemplacen sus archivos.

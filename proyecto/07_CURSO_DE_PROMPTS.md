@@ -1,4 +1,4 @@
-# Curso de prompts para diseño (4 módulos + práctica)
+# Curso de prompts para diseño (6 módulos + práctica)
 
 Basado en las guías oficiales de cada herramienta, consultadas en diciembre de 2026. Los nombres de modelo y las funciones cambian con frecuencia: confirmar en la fuente antes de depender de un detalle.
 
@@ -18,7 +18,7 @@ Fuentes:
 7. Lo exacto (texto, logo, color de marca) se resuelve en edición con el kit de marca; el generador aproxima.
 
 ## Módulo 2. Claude: briefs, rutas y críticas
-Principios de las guías oficiales de Claude: ser claro y directo, dar el contexto o la razón de la instrucción, usar de 3 a 5 ejemplos dentro de etiquetas `<example>` y separar partes con etiquetas XML descriptivas.
+Principios de las guías oficiales de Claude: ser claro y directo, dar el contexto o la razón de la instrucción, usar de 3 a 5 ejemplos dentro de etiquetas `<example>` y separar partes con etiquetas XML descriptivas (la guía usa `<example>`; sirven nombres descriptivos como `<ejemplo>`).
 
 Prompt débil:
 ```
@@ -36,7 +36,7 @@ Crítica con rúbrica:
 <pieza>[adjunta la imagen o pega la especificación con hex y tamaños]</pieza>
 <tarea>Critica la pieza con la rúbrica del archivo 05. Calcula la razón de contraste con los hex. Tabla: criterio, observación, severidad, corrección. Cierra con las 2 correcciones de mayor impacto.</tarea>
 ```
-Ejercicio: reescribe un prompt tuyo con las tres etiquetas y compara la respuesta con la del prompt original.
+Ejercicio: reescribe un prompt tuyo con etiquetas como esas y compara la respuesta con la del prompt original.
 
 ## Módulo 3. Nano Banana: imagen
 Estructura recomendada: sujeto, acción, entorno, estilo, encuadre de cámara, iluminación, ambiente, formato (indica la relación de aspecto, por ejemplo 16:9). Para edición: di qué se conserva y qué cambia.

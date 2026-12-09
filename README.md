@@ -2,7 +2,7 @@
 
 **Si no eres técnica o técnico:** abre solo `documentacion/Melius_Guia_Configuracion_Diseno_IA_2026-12-08.pdf` (o `guias/01_CONFIGURACION.md`) y sigue ese documento. El resto de esta página es para perfiles técnicos.
 
-Proyecto listo para claude.ai que convierte a Claude en copiloto de diseño (tutor, productor y crítico) con la ruta de estudio Claude, Nano Banana, Flow y Adobe, y flujos con los conectores del equipo.
+Proyecto listo para claude.ai que convierte a Claude en copiloto de diseño (tutor, productor y crítico) con una ruta de estudio que recorre Claude, Nano Banana, Flow y Adobe, y flujos con los conectores del equipo.
 
 ## Contenido
 
@@ -37,6 +37,9 @@ Proyecto listo para claude.ai que convierte a Claude en copiloto de diseño (tut
 De lo descargado, el proyecto de claude.ai usa solo la carpeta `proyecto/`: el texto de `01_` se pega en Instrucciones y `02_` a `07_` se suben como Conocimiento (6 archivos).
 
 Después seguir `guias/01_CONFIGURACION.md`.
+
+## Soporte
+TI: andrew.arizmendi@meliusservices.com
 
 ## Alcance y límites
 

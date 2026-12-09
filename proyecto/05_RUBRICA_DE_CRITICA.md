@@ -5,7 +5,7 @@ Evalúa siempre los seis criterios, en este orden, y entrega la tabla: criterio,
 | Criterio | Qué se revisa |
 |---|---|
 | Jerarquía | Hay un solo punto de entrada claro; el orden de lectura es título, apoyo, acción. Competencia entre tamaños o pesos similares es falla. |
-| Contraste | Razón de contraste calculada con los hex. Texto normal mínimo 4.5:1; texto grande (24 px o 18.66 px en negrita o más) mínimo 3:1. |
+| Contraste | Razón de contraste calculada con los hex. Texto normal mínimo 4.5:1; texto grande (24 px o más; 18.66 px o más si va en negrita) mínimo 3:1. |
 | Legibilidad | Tamaño mínimo de texto para el medio, longitud de línea, interlineado, texto sobre imagen sin velo. |
 | Consistencia de marca | Colores, tipografía, logo y tono contra el kit del archivo 04. Declarar qué kit se usó como referencia. |
 | Composición | Alineaciones, márgenes, espacio vacío, agrupación de elementos relacionados. |

@@ -1,4 +1,4 @@
-# Guía de estudio: IA para diseño (Melius Services, noviembre 2026)
+# Guía de estudio: IA para diseño (Melius Services, noviembre de 2026)
 
 Ruta de aprendizaje con recursos gratuitos para la Dirección de Diseño. Ritmo sugerido: 3 a 4 horas por semana (estimación de Melius, no de las fuentes). Cada semana termina con un ejercicio sobre una marca real de Melius.
 
@@ -15,11 +15,11 @@ Ruta de aprendizaje con recursos gratuitos para la Dirección de Diseño. Ritmo 
 
 ## Nano Banana (Gemini)
 - Práctica gratis con límites: gemini.google.com (subir foto y editar con instrucciones); aistudio.google.com (más control de parámetros).
-- Aprender: ai.google.dev/gemini-api/docs/image-generation; deepmind.google/models/gemini-image; datacamp.com/tutorial/gemini-2-5-flash-image-guide (tercero).
+- Aprender: ai.google.dev/gemini-api/docs/image-generation; deepmind.google/models/gemini-image; datacamp.com/tutorial/gemini-2-5-flash-image-guide (sitio de terceros).
 
 ## Google Flow
 - Oficial: flow.google.com; ayuda: support.google.com/flow. Créditos y límites varían, verificar al registrarse.
-- Complementarios: video "Creating in Flow" (YouTube); Tom's Guide (tercero).
+- Complementarios: video "Creating in Flow" (YouTube); Tom's Guide (sitio de terceros).
 - Ejercicio: spot de 15 segundos con un fotograma generado en Nano Banana.
 
 ## Suite Adobe

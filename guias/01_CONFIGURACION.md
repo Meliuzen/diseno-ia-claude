@@ -2,6 +2,9 @@
 
 Si no eres técnica o técnico, esta guía y el PDF de `documentacion/` son todo lo que necesitas. Ignora el resto del repositorio.
 
+## Soporte
+TI: andrew.arizmendi@meliusservices.com. Para pedir tu asiento, tu invitación, un conector habilitado o ayuda con cualquier paso de esta guía.
+
 ## Palabras que verás
 | Palabra | Significado |
 |---|---|
@@ -17,7 +20,7 @@ Si no eres técnica o técnico, esta guía y el PDF de `documentacion/` son todo
 
 ## Requisitos
 - Un **asiento de Claude** (plan de equipo) asignado a tu correo de trabajo. Lo asigna TI: revisa tu correo por la invitación e inicia sesión en claude.ai. Sirve el navegador o la app de escritorio; los pasos son iguales.
-- Un plan que incluya **Proyectos**. Si no ves esa opción en el menú lateral: confirma que entraste con tu correo de trabajo y avisa a TI o a quien te compartió el enlace. Sin Proyectos no puedes usar el arnés completo.
+- Un plan que incluya **Proyectos**. Si no ves esa opción en el menú lateral: confirma que entraste con tu correo de trabajo y avisa a TI (andrew.arizmendi@meliusservices.com). Sin Proyectos no puedes usar el arnés completo.
 - El material descargado.
 
 ## Licencias y asientos (solo para quien compra o administra)
@@ -30,7 +33,7 @@ Si no eres técnica o técnico, esta guía y el PDF de `documentacion/` son todo
 1. Abre https://github.com/Meliuzen/diseno-ia-claude
 2. Botón verde **Code**, luego **Download ZIP**. Descomprime el archivo.
 3. De toda la carpeta solo usarás **proyecto**. Lo demás es para consulta.
-Si te pide iniciar sesión en GitHub o dice "Page not found", pide que te compartan el ZIP directamente.
+Si te pide iniciar sesión en GitHub o dice "Page not found", pide a quien te dio el enlace que te comparta el ZIP directamente.
 
 ## Paso 2: crear el proyecto
 1. En claude.ai, menú lateral, **Proyectos**, **Nuevo proyecto**.
@@ -38,9 +41,9 @@ Si te pide iniciar sesión en GitHub o dice "Page not found", pide que te compar
 
 ## Paso 3: instrucciones y conocimiento
 **A. Instrucciones (se pega texto).**
-1. Clic derecho en `proyecto/01_INSTRUCCIONES_DEL_PROYECTO.md`, Abrir con, Bloc de notas (Windows) o TextEdit (Mac). Si TextEdit muestra barra de formato: menú Formato, Convertir en texto plano.
+1. Haz clic derecho en `proyecto/01_INSTRUCCIONES_DEL_PROYECTO.md`, elige Abrir con y luego Bloc de notas (Windows) o TextEdit (Mac). Si TextEdit muestra barra de formato: menú Formato, Convertir en texto plano.
 2. Selecciona todo y copia.
-3. En el proyecto, Instrucciones, editar, pega **todo** y guarda.
+3. En el proyecto, abre Instrucciones, elige Editar, pega **todo** y guarda.
 
 **B. Conocimiento (se suben 6 archivos).**
 1. En el proyecto, Conocimiento o Archivos, agregar.
@@ -53,7 +56,7 @@ Debe responder con ejercicios de la ruta de estudio de 4 semanas y cerrar con un
 
 | Síntoma | Causa probable | Acción |
 |---|---|---|
-| No aparece "Proyectos" | El plan no lo incluye | Avisar a TI |
+| No aparece "Proyectos" | El plan no lo incluye | Avisar a TI (andrew.arizmendi@meliusservices.com) |
 | Responde genérico o no conoce la semana 1 | Falta un archivo o las instrucciones están incompletas | Revisar los 6 archivos y volver a pegar todo |
 | Sigue igual | Chat fuera del proyecto | Abrir chat nuevo dentro del proyecto |
 
@@ -62,11 +65,11 @@ Debe responder con ejercicios de la ruta de estudio de 4 semanas y cerrar con un
 2. Si ignora la marca o el formato: "Revisa las instrucciones del proyecto y rehaz la pieza con la marca [nombre]".
 3. Tras 3 intentos sin mejora, abre un chat nuevo dentro del proyecto con el brief y el mejor resultado hasta ahora.
 4. Si Claude da una cifra, precio o dato legal, verifícalo antes de usarlo.
-5. Si sigue mal, avisa a Dirección de Diseño con una captura y lo que esperabas.
-Si aparece un aviso de límite de uso, espera o avisa a TI. Un chat por entregable y una marca por chat, para que Claude no mezcle marcas.
+5. Si sigue mal, escribe a TI (andrew.arizmendi@meliusservices.com) con una captura y lo que esperabas.
+Si aparece un aviso de límite de uso, espera o avisa a TI (andrew.arizmendi@meliusservices.com). Un chat por entregable y una marca por chat, para que Claude no mezcle marcas.
 
 ## Dónde conseguir las herramientas de imagen y video
 Claude escribe los prompts; las imágenes y videos se generan en estas herramientas. Direcciones oficiales: Nano Banana en gemini.google.com o aistudio.google.com, Flow en flow.google.com, Firefly en firefly.adobe.com. Tienen nivel gratuito con límites que cambian: verifícalos en cada sitio. Si la empresa tiene licencias de Adobe u otras, pide tu acceso a TI.
 
 ## Actualizar
-Cuando el repositorio cambie, descarga de nuevo. Quita el archivo anterior (papelera) y sube el nuevo; vuelve a pegar el texto de `01_` en Instrucciones.
+Cuando el repositorio cambie, descarga de nuevo. Elimina del proyecto cada archivo anterior (ícono de papelera) y sube el nuevo; vuelve a pegar el texto de `01_` en Instrucciones.

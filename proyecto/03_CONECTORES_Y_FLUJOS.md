@@ -8,7 +8,7 @@ Estos conectores pueden estar disponibles según el plan y la cuenta; el que no 
 | Canva | Generar y editar piezas, aplicar kit de marca, variantes de formato |
 | Figma | Leer sistemas de diseño y frames para críticas y handoff |
 | Magnific | Escalar y mejorar imágenes generadas en Nano Banana |
-| Higgsfield | Generación de video/imagen complementaria a Flow |
+| Higgsfield | Generación de video e imagen complementaria a Flow |
 | Google Drive / Slides / Docs | Guardar entregables, armar la presentación del ejercicio final |
 | Notion | Bitácora de ejercicios y prompts que funcionaron |
 

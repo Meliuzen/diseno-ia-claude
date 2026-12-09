@@ -9,7 +9,7 @@
 | Ventaja | Simple, compartible con el plan de equipo | Trabaja sobre carpetas y archivos reales (assets, prompts, bitácora) |
 
 ## A. Navegador
-Seguir la guía `guias/01_CONFIGURACION.md` (o el PDF de `documentacion/`). Resumen: crear el proyecto, pegar `proyecto/01_...`, subir `proyecto/02_` a `06_` como conocimiento.
+Seguir la guía `guias/01_CONFIGURACION.md` (o el PDF de `documentacion/`). Resumen: crear el proyecto, pegar `proyecto/01_...`, subir `proyecto/02_` a `07_` como conocimiento (6 archivos).
 
 ## B. Línea de comandos (Claude Code)
 

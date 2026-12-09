@@ -8,7 +8,7 @@
 
 La ubicación exacta de los menús puede variar con las versiones de claude.ai. Si no aparece un conector, el plan o la organización pueden restringirlo: pedir a TI.
 
-Si el botón Conectar no aparece o dice solicitar acceso, el administrador de tu plan puede haber restringido ese conector: pide a TI que lo habilite.
+Si el botón Conectar no aparece o dice solicitar acceso, el administrador de tu plan puede haber restringido ese conector: pide a TI que lo habilite (andrew.arizmendi@meliusservices.com).
 
 ## Conectores propuestos
 | Herramienta | Uso | Primera prueba |

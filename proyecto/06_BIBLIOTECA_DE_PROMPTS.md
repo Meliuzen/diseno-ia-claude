@@ -2,7 +2,7 @@
 
 Principios (guías oficiales de cada herramienta): descripción en prosa, intención de la pieza, redacción en positivo, relación de aspecto explícita, una sola intención por prompt, iteración cambiando una variable. Detalle y ejemplos buenos y malos: archivo 07.
 
-Todos se entregan en bloque de código, listos para pegar, con 3 variantes que cambian una sola variable (por ejemplo, el encuadre). Los generadores no garantizan colores exactos, texto legible ni logos: lo exacto se resuelve después en Canva, Figma o Adobe (archivo 04).
+Todas las plantillas se entregan en bloque de código, listos para pegar, con 3 variantes que cambian una sola variable (por ejemplo, el encuadre). Los generadores no garantizan colores exactos, texto legible ni logos: lo exacto se resuelve después en Canva, Figma o Adobe (archivo 04).
 
 ## Imagen (Nano Banana)
 ```
