@@ -16,13 +16,14 @@ Si no eres técnica o técnico, esta guía y el PDF de `documentacion/` son todo
 | Melius / Melius GO | Melius: marca corporativa (documentos, informes). Melius GO: productos como Zenit o Clocking |
 
 ## Requisitos
-- Cuenta de Claude (claude.ai) con tu correo de trabajo. Sirve el navegador o la app de escritorio; los pasos son iguales.
+- Un **asiento de Claude** (plan de equipo) asignado a tu correo de trabajo. Lo asigna TI: revisa tu correo por la invitación e inicia sesión en claude.ai. Sirve el navegador o la app de escritorio; los pasos son iguales.
 - Un plan que incluya **Proyectos**. Si no ves esa opción en el menú lateral: confirma que entraste con tu correo de trabajo y avisa a TI o a quien te compartió el enlace. Sin Proyectos no puedes usar el arnés completo.
 - El material descargado.
 
-## Licencias (solo para quien compra)
+## Licencias y asientos (solo para quien compra o administra)
 - Requiere un plan de pago que incluya Proyectos y conectores. Precios y alcance: verificar en claude.com/pricing, no se citan aquí porque cambian.
-- Para un equipo conviene un plan de equipo (Team) con un administrador de TI que cree el proyecto una vez y lo comparta. Confirmar en la página de precios que incluya compartir proyectos y administrar conectores.
+- Se usarán asientos de Claude: un asiento por persona del equipo de diseño, bajo un plan de equipo con un administrador de TI que asigna los asientos, crea el proyecto una vez y lo comparte. Confirmar en la página de precios y con una cuenta de prueba que el plan incluya Proyectos, compartir proyectos y administrar conectores, y cuántos asientos mínimos exige.
+- Lista para el administrador: (1) comprar los asientos, (2) invitar a cada persona con su correo de trabajo, (3) crear el proyecto con los archivos de `proyecto/`, (4) compartirlo con el equipo, (5) habilitar los conectores que se usarán, (6) verificar con una persona que ve el proyecto y puede abrir un chat. Los pasos exactos de cada pantalla de administración: consultar la documentación oficial de Claude.
 - Antes de comprar, validar con una cuenta de prueba que se puede crear el proyecto y activar un conector.
 
 ## Paso 1: descargar
